@@ -54,7 +54,7 @@ class BackgroundService {
     await Workmanager().registerPeriodicTask(
       'backgroundNotificationTask',
       'backgroundNotification',
-      frequency: const Duration(minutes: 1),
+      frequency: const Duration(minutes: 3),
       initialDelay: const Duration(seconds: 10),
       constraints: Constraints(
         networkType: NetworkType.connected,
